@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=h1, initial-scale=1.0">
+    <title>Costal-Weather-Alert-Safety-Board</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="logo">
+            <h2>🌊 Coastwise<span>.</span>
+            </h2>
+            <p>Weather & Sea-Safety Monitoring</p>
+        </div>
+
+        <nav class="navbar">
+            <a href="#stat-cards" class="active">Dashboard</a>
+            <a href="#alertsContainer">Alerts</a>
+        </nav>
+    </header>
+
+    <!-- Main Dashboard -->
+    <main class="dashboard">
+        <section class="welcome-section">
+            <h1>Coastal Weather Dashboard</h1>
+            <p>Monitor weather conditions and safety alerts across India's coastline.</p>
+        </section>
+
+        <!-- Overview Cards -->
+        <section id="stat-cards" class="stats-container">
+
+            <div class="stat-card">
+                <h3>Total Alerts</h3>
+                <p>5</p>
+
+            </div>
+
+            <div class="stat-card">
+                <h3>Severe Alerts</h3>
+                <p>1</p>
+
+            </div>
+
+            <div class="stat-card">
+                <h3>Coastal Zones</h3>
+                <p>4</p>
+
+            </div>
+
+            <div class="stat-card">
+                <h3>Active Monitoring</h3>
+                <p>24/7</p>
+
+            </div>
+
+        </section>
+
+        <!-- Alerts Section -->
+
+        <section class="alerts-section">
+            <div class="section-heading">
+                <h2>Latest Coastal Alerts</h2>
+                <p>Weather and sea-safety updates</p>
+            </div>
+            <div class="Search-filter-section">
+                <div class="search-input"><input type="text" id="search-input"
+                        placeholder="search city,Alerts"></div>
+                <select name="" id="severityfilter" class="severity-filter">
+                    <option value="all">ALL Alerts</option>
+                    <option value="Severe">Severe</option>
+                    <option value="advisory">Advisory</option>
+                    <option value="warning">Warning</option>
+                </select>
+                
+                <button id="reset" class="search-reset-btn">Reset Button</button>
+            </div>
+            <div id="alertsContainer" class="alerts-container">
+            </div>
+        </section>
+
+    </main>
+    <!---MODAL  HTML GOES HERE -->
+    <div class="modal" id="alertModal">
+        <div class="modal-content">
+            <button id="closemodal" class="closebtn">X</button>
+            <h2 id="modalTitle"></h2>
+            <span id="modalseverity"></span>
+            <p id="modalDescription"></p>
+            <p id="modalzone"></p>
+            <p id="modalwind"></p>
+            <p id="modalWave"></p>
+            <p id="modalSafety"></p>
+
+        </div>
+    </div>
+    <!-- JavaScript -->
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
